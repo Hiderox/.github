@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="https://ik.imagekit.io/7whcdvhbv/logo.png" width="150" alt="Hiderox Logo"/>
 </p>
@@ -11,19 +12,27 @@
   <img src="https://img.shields.io/badge/Theme-Cyberpunk-ed1cff?style=flat-square" />
 </p>
 
+
+```bash
+hiderox@privacy:~$ ./initialize_privacy_protocol.sh
+[+] Scanning for digital vulnerabilities...
+[+] Activating quantum encryption...
+[+] Establishing secure channels...
+[+] Masking digital footprint...
+[✓] Privacy protocol initialized successfully
+hiderox@privacy:~$ █
+```
+
+> <span style="color:#FF00FF;">"When privacy is outlawed, only outlaws will have privacy."</span>  
+> <span style="color:#FF0080;">— Hiderox Manifest</span>
+
 ---
-
-> “When privacy is outlawed, only outlaws will have privacy.”  
-> _— Hiderox Manifest_
-
----
-
 
 ## 🌌 Welcome to the Underground
 
 **Hiderox** is a next-gen Privacy-as-a-Service collective.  
-We don’t advertise. We encrypt.  
-We don’t pivot. We deploy.
+We don't advertise. We encrypt.  
+We don't pivot. We deploy.
 
 Our mission? To empower **builders, dissidents, creators, and outlaws** with tools that preserve their **freedom**, **identity**, and **digital fire**.
 
@@ -42,6 +51,15 @@ Our mission? To empower **builders, dissidents, creators, and outlaws** with too
 
 ## 🚀 Hiderox Labs
 
+```bash
+hiderox@lab:~$ ./hiderox_cli --init
+[!] Generating quantum-resistant keypair...
+[!] Creating multi-sig wallet structure...
+[!] Establishing air-gapped signing protocol...
+[✓] HideraX CLI initialized
+hiderox@lab:~$ █
+```
+
 > Small scripts. Big paranoia. Ultimate control.
 
 ### 🎛️ `HideraX`
@@ -57,23 +75,33 @@ Supports:
 
 ## 🔌 Connect with the Node
 
-🌐 [hiderox.com](https://hiderox.com)  
-📧 [info@hiderox.com](mailto:info@hiderox.com)  
-🐙 [github.com/Hiderox](https://github.com/Hiderox)  
-👤 Founder: Saad ([@Cyber-Dioxide](https://github.com/Cyber-Dioxide))  
-🔗 [LinkedIn](https://linkedin.com/company/hiderox-technologies)
+<div align="center">
+
+[🌐 **Website**](https://hiderox.com) • 
+[📧 **Email**](mailto:info@hiderox.com) • 
+[🐙 **GitHub**](https://github.com/Hiderox) • 
+[💼 **LinkedIn**](https://linkedin.com/company/hiderox-technologies)
+
+</div>
+
+👤 **Founder**: Saad ([@Cyber-Dioxide](https://github.com/Cyber-Dioxide))
 
 ---
 
 ## 🔐 Statement
 
-> _We are not a tool for evasion. We are a tool for survival._  
+```bash
+hiderox@manifest:~$ cat statement.txt
+We are not a tool for evasion. We are a tool for survival.
 Everything here is built for lawful privacy and informational freedom.
+hiderox@manifest:~$ █
+```
 
 ---
 
 <p align="center">
   <img src="https://ik.imagekit.io/7whcdvhbv/logo.png" width="100" />
   <br/>
-  <i>Built for ghosts, by ghosts.</i>
+  <i><span style="color:#00FFFF;">Built for ghosts, by ghosts.</span></i>
 </p>
+```
