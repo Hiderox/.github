@@ -73,18 +73,6 @@ Supports:
 
 ---
 
-## 🔌 Connect with the Node
-
-<div align="center">
-
-[🌐 **Website**](https://hiderox.com) • 
-[📧 **Email**](mailto:info@hiderox.com) • 
-[🐙 **GitHub**](https://github.com/Hiderox) • 
-[💼 **LinkedIn**](https://linkedin.com/company/hiderox-technologies)
-
-</div>
-
-👤 **Founder**: Saad ([@Cyber-Dioxide](https://github.com/Cyber-Dioxide))
 
 ---
 
